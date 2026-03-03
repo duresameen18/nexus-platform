@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Platform - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/index.global.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-brand">
+            <h1>🚀 Nexus Platform</h1>
+            <span class="role-badge" id="roleBadge">💼 Investor</span>
+        </div>
+        <div class="navbar-actions">
+            <div class="user-info">
+                <span class="user-name">John Doe</span>
+                <div class="avatar">JD</div>
+            </div>
+            <button class="btn-logout" onclick="logout()">
+                Logout
+            </button>
+        </div>
+    </nav>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-menu">
+                <a href="dashboard.html" class="menu-item active">
+                    <span class="menu-icon">📊</span>
+                    <span class="menu-label">Dashboard</span>
+                </a>
+                <a href="pages/calendar.html" class="menu-item">
+                    <span class="menu-icon">📅</span>
+                    <span class="menu-label">Calendar</span>
+                </a>
+                <a href="pages/video-call.html" class="menu-item">
+                    <span class="menu-icon">📹</span>
+                    <span class="menu-label">Video Call</span>
+                </a>
+                <a href="pages/documents.html" class="menu-item">
+                    <span class="menu-icon">📄</span>
+                    <span class="menu-label">Documents</span>
+                </a>
+                <a href="pages/payments.html" class="menu-item">
+                    <span class="menu-icon">💰</span>
+                    <span class="menu-label">Payments</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="dashboard">
+                <div class="dashboard-header">
+                    <h1>Welcome back! 👋</h1>
+                    <p>Here's what's happening with your investments today.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">💼</div>
+                        <div class="stat-info">
+                            <h3>12</h3>
+                            <p>Active Investments</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">💰</div>
+                        <div class="stat-info">
+                            <h3>$2.5M</h3>
+                            <p>Total Invested</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📅</div>
+                        <div class="stat-info">
+                            <h3>5</h3>
+                            <p>Upcoming Meetings</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📄</div>
+                        <div class="stat-info">
+                            <h3>3</h3>
+                            <p>Pending Documents</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-sections">
+                    <div class="section">
+                        <h2>📅 Upcoming Meetings</h2>
+                        <div class="meeting-list">
+                            <div class="meeting-item">
+                                <div class="meeting-time">Today, 2:00 PM</div>
+                                <div class="meeting-title">Investment Discussion - TechStart</div>
+                                <button class="btn-small" onclick="window.location.href='pages/video-call.html'">Join</button>
+                            </div>
+                            <div class="meeting-item">
+                                <div class="meeting-time">Tomorrow, 10:00 AM</div>
+                                <div class="meeting-title">Q&A Session - EcoSolutions</div>
+                                <button class="btn-small" onclick="window.location.href='pages/calendar.html'">Schedule</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <h2>📄 Recent Documents</h2>
+                        <div class="document-list">
+                            <div class="document-item">
+                                <span class="doc-icon">📄</span>
+                                <div class="doc-info">
+                                    <div class="doc-name">Investment Agreement</div>
+                                    <div class="doc-status signed">Signed</div>
+                                </div>
+                            </div>
+                            <div class="document-item">
+                                <span class="doc-icon">📄</span>
+                                <div class="doc-info">
+                                    <div class="doc-name">NDA Document</div>
+                                    <div class="doc-status pending">In Review</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section">
+                        <h2>💰 Recent Transactions</h2>
+                        <div class="transaction-list">
+                            <div class="transaction-item">
+                                <div class="transaction-info">
+                                    <div class="transaction-desc">Investment in TechStart</div>
+                                    <div class="transaction-date">Feb 15, 2026</div>
+                                </div>
+                                <div class="transaction-amount outgoing">-$500K</div>
+                            </div>
+                            <div class="transaction-item">
+                                <div class="transaction-info">
+                                    <div class="transaction-desc">Returns from EcoSolutions</div>
+                                    <div class="transaction-date">Feb 10, 2026</div>
+                                </div>
+                                <div class="transaction-amount incoming">+$125K</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
